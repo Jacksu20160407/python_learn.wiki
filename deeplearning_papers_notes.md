@@ -1,1 +1,6 @@
 [sppnet](http://blog.csdn.net/v1_vivian/article/details/73275259)
+[原始图片中的ROI如何映射到到feature map?](https://zhuanlan.zhihu.com/p/24780433)
+[faster-rcnn 之 RPN网络的结构解析](http://blog.csdn.net/sloanqin/article/details/51545125)
+[Faster R-CNN](https://zhuanlan.zhihu.com/p/24916624?refer=xiaoleimlnote)
+[目标检测-RCNN系列](http://blog.csdn.net/linolzhang/article/details/54344350)
+[用于图像分割的卷积神经网络：从R-CNN到Mask R-CNN](http://baijiahao.baidu.com/s?id=1565540901594666&wfr=spider&for=pc)
